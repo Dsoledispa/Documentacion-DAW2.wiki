@@ -25,3 +25,28 @@ try {
   return $e->getMessage();
 }
 ```
+
+### JSON compleja
+```
+return response()->json(array(
+            'datos' => $datos,
+            'datos_categoria' => $datos_categoria,
+
+        ));
+```
+
+### guardar imagenes
+```
+$path=$req->file('foto')->store('uploads','public');
+```
+
+### para usar consultas complejas he cambiado en config/database.php una configuracion de mysql, cambiado de strict => true a false
+
+### consulta compleja
+```
+SELECT r.*, nt.*, GROUP_CONCAT(t.categoria) FROM  `tbl_restaurante` r
+                LEFT JOIN `tbl_num_tipos` nt on r.id=nt.id_restaurante
+                LEFT JOIN `tbl_tipo` t on nt.id_tipo=t.id
+                GROUP BY r.id
+                HAVING COUNT(r.id)>1;
+```
