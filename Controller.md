@@ -35,6 +35,14 @@ return response()->json(array(
         ));
 ```
 
+### mod/eliminar
+```
+try {
+            return response()->json(array('resultado'=> 'OK'));
+        } catch (\Throwable $th) {
+            return response()->json(array('resultado'=> 'NOK: '.$th->getMessage()));
+        }
+```
 ### guardar imagenes
 ```
 $path=$req->file('foto')->store('uploads','public');
