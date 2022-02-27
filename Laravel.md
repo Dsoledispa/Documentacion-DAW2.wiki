@@ -1,0 +1,21 @@
+### Crear carpeta
+```
+composer create-project laravel/laravel Nombre
+```
+
+### Crear controller
+```
+php artisan make:model Nombre -mcr
+```
+
+### Guardar y leer imagenes
+```
+php artisan storage:link
+```
+
+### Clonar laravel
+```
+composer install
+php artisan key:generate
+php artisan storage:link
+```
