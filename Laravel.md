@@ -19,3 +19,8 @@ composer install
 php artisan key:generate
 php artisan storage:link
 ```
+
+### Mail controller
+```
+php artisan make:mail EnviarMensaje
+```
