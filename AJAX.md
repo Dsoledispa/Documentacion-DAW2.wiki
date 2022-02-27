@@ -39,3 +39,28 @@ function leerJS() {
     ajax.send(formData);
 }
 ```
+
+### Modificar/eliminar
+```
+function eliminarJS(id) {
+    var formData = new FormData();
+    formData.append('_token', document.getElementById('token').getAttribute("content"));
+
+    var ajax = objetoAjax();
+
+    ajax.open("POST", "eliminar/" + id, true);
+    ajax.onreadystatechange = function() {
+        if (ajax.readyState == 4 && ajax.status == 200) {
+            var respuesta = JSON.parse(this.responseText);
+            if (respuesta.resultado == "OK") {
+                document.getElementById('mensaje').innerHTML = 'Registro eliminado correctamente';
+                ç
+            } else {
+                docuemnt.getElementById('mensaje').innerHTML = 'Error';
+            }
+            leerJS();
+        }
+    }
+    ajax.send(formData);
+}
+```
