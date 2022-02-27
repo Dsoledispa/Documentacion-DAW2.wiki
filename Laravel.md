@@ -31,3 +31,10 @@ composer global require laravel/installer
 laravel new ejemplo
 php artisan route:list
 ```
+
+### HTML
+```
+<link rel="stylesheet" href="{!! asset('css/styles.css') !!}">
+<meta name="csrf-token" id="token" content="{{ csrf_token() }}">
+<i onclick='window.location="{{url("/logout")}}"'></i>
+```
