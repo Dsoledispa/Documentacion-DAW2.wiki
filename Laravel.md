@@ -24,3 +24,10 @@ php artisan storage:link
 ```
 php artisan make:mail EnviarMensaje
 ```
+
+### funciones automaticas
+```
+composer global require laravel/installer
+laravel new ejemplo
+php artisan route:list
+```
