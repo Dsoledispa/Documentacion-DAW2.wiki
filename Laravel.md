@@ -32,6 +32,11 @@ laravel new ejemplo
 php artisan route:list
 ```
 
+### limpiar cache
+```
+php artisan cache:clear
+```
+
 ### HTML
 ```
 <link rel="stylesheet" href="{!! asset('css/styles.css') !!}">
