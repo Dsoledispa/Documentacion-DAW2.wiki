@@ -38,3 +38,9 @@ pull requests
 //eliminar rama secundaria
 git pull
 ```
+
+### ruta en la nube
+```
+git remote -v
+git remote set-url origin new.git.url/here
+```
