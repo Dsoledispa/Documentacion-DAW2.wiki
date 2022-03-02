@@ -37,6 +37,11 @@ php artisan route:list
 php artisan cache:clear
 ```
 
+### PAYPAL
+```
+composer require paypal/rest-api-sdk-php:*
+```
+
 ### HTML
 ```
 <link rel="stylesheet" href="{!! asset('css/styles.css') !!}">
