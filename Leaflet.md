@@ -1,0 +1,4 @@
+###cosas
+```
+markerdrag.setIcon(prueba);
+```
