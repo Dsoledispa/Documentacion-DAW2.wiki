@@ -11,15 +11,15 @@ SELECT curriculum->'$.idiomas' FROM tbl_trabajador where id_usuario="2"
 SELECT curriculum FROM tbl_trabajador where JSON_VALUE(curriculum, '$.idiomas') IS NULL
 ```
 
-###JSON_SET
+##JSON_SET
 ```
 update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
 ```
-###JSON_SET
+##JSON_INSERT
 ```
 update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
 ```
-###JSON_SET
+##JSON_REPLACE
 ```
 update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
 ```
