@@ -19,10 +19,10 @@ update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_
 Reemplaza solo valores existentes
 
 ```
-update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
+update tbl_trabajador set curriculum = JSON_INSERT(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
 ```
 ## JSON_REPLACE
 Añade solo nuevos valores
 ```
-update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
+update tbl_trabajador set curriculum = JSON_REPLACE(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
 ```
