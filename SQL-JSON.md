@@ -12,6 +12,13 @@ SELECT curriculum FROM tbl_trabajador where JSON_VALUE(curriculum, '$.idiomas') 
 ```
 
 ###JSON_SET
+```
+update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
+```
+###JSON_SET
+```
+update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
+```
 ###JSON_SET
 ```
 update tbl_trabajador set curriculum = JSON_SET(curriculum, '$.idiomas[0].nivel_idioma', "loco") where id_usuario=10
