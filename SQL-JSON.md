@@ -9,6 +9,9 @@ SELECT curriculum->'$.idiomas' FROM tbl_trabajador where id_usuario="2"
 ```
 SELECT curriculum FROM tbl_trabajador where JSON_VALUE(curriculum, '$.idiomas') IS NULL
 ```
+```
+SELECT curriculum FROM tbl_trabajador where curriculum->'$.idiomas' IS NULL
+```
 # Modificar algo del json
 ## JSON_SET
 Reemplaza valores existentes y añade nuevos valores
