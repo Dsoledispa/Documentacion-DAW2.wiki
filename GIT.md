@@ -37,6 +37,7 @@ git push origin main
 pull requests
 //eliminar rama secundaria
 git pull
+git pull origin master --allow-unrelated-histories
 ```
 
 ### ruta en la nube
