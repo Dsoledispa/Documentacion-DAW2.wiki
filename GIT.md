@@ -38,6 +38,7 @@ pull requests
 //eliminar rama secundaria
 git pull
 git pull origin master --allow-unrelated-histories
+git pull --all
 ```
 
 ### ruta en la nube
